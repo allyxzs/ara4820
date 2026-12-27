@@ -1,0 +1,33 @@
+{
+ "n": 4820,
+ "name": "Textile Dyeing Planner",
+ "function": "Local textile dyeing planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#ff79c6",
+ "layout": "fitting",
+ "port": 48200,
+ "defaults": [
+  28.0,
+  7.0,
+  1.0,
+  10.0
+ ],
+ "result": [
+  21.0,
+  2.1,
+  17.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned dye baths",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 44 h64 l-8 52 H36 Z\" fill=\"none\" stroke=\"#ff79c6\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M28 62 q16 -10 32 0 q16 10 32 0\" fill=\"none\" stroke=\"#ff79c6\" stroke-width=\"5\"/><circle cx=\"48\" cy=\"32\" r=\"5\" fill=\"#ff79c6\"/><circle cx=\"70\" cy=\"24\" r=\"4\" fill=\"#ff79c6\"/></svg>"
+}
